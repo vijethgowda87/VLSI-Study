@@ -1,4 +1,3 @@
-vijeth
 I am an Electronics and Communication Engineering student interested in VLSI Design and Semiconductor Technology.
 
 Objective
@@ -15,14 +14,7 @@ Learning Topics
 - Combinational and Sequential Circuits
 - FPGA and ASIC Design
 - VLSI Design Flow
-
-Tools to Learn
-
-- VS Code
-- Git and GitHub
-- Verilog HDL
-- EDA Tools
-
+- 
 Learning Journey
 
 This repository documents my VLSI learning journey, practical experiments, technical notes, and projects.
